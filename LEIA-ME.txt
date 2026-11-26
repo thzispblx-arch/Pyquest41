@@ -1,0 +1,26 @@
+PYQUEST 4.1 - INTERPRETAR ENUNCIADOS E FÓRMULAS
+
+1. Extraia o arquivo ZIP.
+2. Abra a pasta pyquest.
+3. Abra index.html no Chrome ou outro navegador atualizado.
+
+NOVA ABA: “Interpretar + fórmulas”
+- Cole um enunciado e receba pistas organizadas: tipo de questão, palavras-chave, processamento, repetição e saída.
+- Modelos/fórmulas com exemplos numéricos diferentes para média aritmética, média ponderada, soma recursiva, produto de lista, contagem/acumulador, fatorial, área do círculo e soma cumulativa.
+- Mapa para decidir onde entram entrada, processamento, laço, função, chamada, print e return.
+- O tradutor é um apoio local por palavras-chave, não uma IA generativa. Para enunciados incomuns ou fotos, envie o material diretamente ao ChatGPT para análise completa.
+
+MATERIAL DO PROFESSOR INCLUÍDO
+- PDF “Exercícios de Python sobre Funções”: 20 exercícios organizados na aba “Lista do professor / P2”.
+- PDF “Lista de Exercícios de Revisão para P2”: 20 exercícios organizados na mesma aba.
+- Capturas de exercícios recursivos enviadas pelo estudante: 10 exercícios extras.
+- Aulas 10 e 11: listas e métodos de listas; Aula 13: recursividade, caso base, passo recursivo, fatorial, inversão de texto e pilha de chamadas.
+
+IMPORTANTE SOBRE A ORIGEM
+O conteúdo marcado como PDF/captura veio dos materiais enviados. As fórmulas e modelos são explicações didáticas para ajudar a interpretar esses exercícios; não significam que o professor forneceu uma fórmula oficial para cada problema. Conteúdos complementares estão identificados como tais dentro do site.
+
+OBSERVAÇÕES
+- O site funciona localmente, sem precisar de internet para abrir as aulas.
+- O progresso fica salvo no armazenamento local do navegador/aparelho.
+- As soluções são modelos possíveis; pode haver outras respostas corretas.
+- Para questões de programação, leia a explicação e tente trocar os valores de exemplo.
